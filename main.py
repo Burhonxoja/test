@@ -5,8 +5,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-BOT_TOKEN = os.getenv("BOT_TOKEN")
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
+BOT_TOKEN = os.getenv("1137587159:AAFEqHtyfUh7ZXuX44GE9mQJcOT3XhZtgkA")
+OPENAI_API_KEY = os.getenv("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")
 
 openai.api_key = OPENAI_API_KEY
 
@@ -72,4 +72,5 @@ async def problem(m: types.Message):
 
 
 if __name__ == "__main__":
+
     executor.start_polling(dp)
